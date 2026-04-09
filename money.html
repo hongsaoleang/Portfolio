@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Quotation Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        table {
+            width: 100%;
+            max-width: 900px;
+            border-collapse: collapse;
+            background-color: white;
+            border: 1px solid #000;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        th {
+            background-color: #ffffff;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Styling for Item Names in Red */
+        .item-name {
+            color: #d90000;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .khmer-text {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* Product Images */
+        .product-img {
+            max-width: 120px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Pricing Columns Alignment */
+        .price-col {
+            text-align: right;
+            padding-right: 15px;
+            white-space: nowrap;
+        }
+
+        .currency {
+            float: left;
+            margin-left: 5px;
+        }
+
+        .total-amount {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Footer Row */
+        .footer-row {
+            background-color: #e0e0e0;
+            font-weight: bold;
+        }
+
+        .final-total {
+            color: #d90000;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <thead>
+        <tr>
+            <th style="width: 25%;">Item Name</th>
+            <th style="width: 15%;">Picture</th>
+            <th style="width: 10%;">Quantity</th>
+            <th style="width: 10%;">Warranty</th>
+            <th style="width: 20%;">Unit Price</th>
+            <th style="width: 20%;">Total DDP Amount</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="item-name">
+                <span class="khmer-text">ផ្ទាំងសូឡា</span> Longi 645W
+            </td>
+            <td><img src="./images/image1.png" alt="Solar" class="product-img"></td>
+            <td>20</td>
+            <td>15Y</td>
+            <td class="price-col"><span class="currency">$</span> 120.00</td>
+            <td class="total-amount">$2,400.00</td>
+        </tr>
+
+        <tr>
+            <td class="item-name">
+                Deye Inverter<br>10kw(Input&Output 220vac)
+            </td>
+            <td><img src="./images/image2.png" alt="Inverter" class="product-img"></td>
+            <td>1Pcs</td>
+            <td>5Y</td>
+            <td class="price-col"><span class="currency">$</span> 1,870.00</td>
+            <td class="total-amount">$1,870.00</td>
+        </tr>
+
+        <tr>
+            <td class="item-name">
+                <span class="khmer-text">អាគុយ</span>/Lithuim Battery 16Kwh
+            </td>
+            <td><img src="./images/image3.png" alt="Battery" class="product-img"></td>
+            <td>2</td>
+            <td>5Y</td>
+            <td class="price-col"><span class="currency">$</span> 1,880.00</td>
+            <td class="total-amount">$3,760.00</td>
+        </tr>
+
+        <tr>
+            <td class="item-name">
+                <span class="khmer-text">ខ្សែកាបសូឡា</span>/Solar Cable 6mm
+            </td>
+            <td><img src="./images/image4.png" alt="Cable" class="product-img"></td>
+            <td>4R</td>
+            <td></td>
+            <td class="price-col"><span class="currency">$</span> 95.00</td>
+            <td class="total-amount">$380.00</td>
+        </tr>
+
+        <tr>
+            <td class="item-name">Solar Structur</td>
+            <td><img src="./images/image5.png" alt="Structure" class="product-img"></td>
+            <td>1Set</td>
+            <td></td>
+            <td class="price-col"><span class="currency">$</span> 450.00</td>
+            <td class="total-amount">$450.00</td>
+        </tr>
+        <tr>
+            <td class="item-name">សេវ៉ាតម្លេីង</td>
+            <td><img src="./images/image6.png" alt="Structure" class="product-img"></td>
+            <td>1Set</td>
+            <td></td>
+            <td class="price-col"><span class="currency">$</span> 2500.00</td>
+            <td class="total-amount">$2500.00</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr class="footer-row">
+            <td colspan="5">Total ( Phnom Penh )</td>
+            <td class="final-total">$11,360.00</td>
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>

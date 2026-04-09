@@ -1,0 +1,37 @@
+/* Custom CSS Variables for easy theme management */
+:root {
+  --dark-bg: #0b0f1a;
+  --card-bg: #161b2a;
+  --accent: #38bdf8; /* Modern Cyan */
+}
+
+body {
+  background-color: var(--dark-bg);
+  color: #e2e8f0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Customizing Bootstrap Buttons */
+.btn-primary {
+  background-color: var(--accent);
+  border: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+/* Custom Project Card */
+.pro-card {
+  background-color: var(--card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  transition: border 0.3s ease;
+}
+
+.pro-card:hover {
+  border-color: var(--accent);
+}
