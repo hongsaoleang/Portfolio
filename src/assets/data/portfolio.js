@@ -1,7 +1,8 @@
 export const myInfo = {
-    name: "Hong Saoleang",
-    title: "Full-stack Developer",
-    about: "Architecting high-performance digital experiences with Vue, Flutter, and Laravel. Passionate about clean code and scalable system design.",
+  name: "Hong Saoleang",
+  title: "Software Engineering",
+  about:
+    "I am a software engineering student dedicated to building dependable digital systems from the database architecture to the user interface. I specialize in developing full-stack web and mobile solutions, designing normalized database structures, and integrating robust APIs. Additionally, I translate complex enterprise data into actionable business intelligence dashboards using Oracle SQL and Power BI",
 };
 
 export const frameworks = [
@@ -30,6 +31,59 @@ export const ideTools = [
     { src: '/images/GitHub.png', alt: 'GitHub' },
     { src: '/images/Figma.png', alt: 'Figma' }
 ];
+
+export const studyJourney = [
+  {
+    date: "Oct 2024",
+    title: "Academic Excellence",
+    highlight: "BACII Grade A",
+    desc: "Crossed the high school finish line by achieving a Grade A on the national BACII examination, a milestone that opened every door that followed.",
+    skills: ["Discipline", "Academic focus", "Problem solving"]
+  },
+  {
+    date: "Dec 2024",
+    title: "University Foundations",
+    highlight: "Computer Science & Engineering",
+    desc: "Stepped into ACLEDA University of Business to pursue Computer Science & Engineering, writing my first lines of code and building a professional software engineering mindset.",
+    skills: ["Programming basics", "Algorithms", "Engineering mindset"]
+  },
+  {
+    date: "Jan 2025",
+    title: "Multilingual & Communication Training",
+    highlight: "English and Mandarin Chinese",
+    desc: "Enrolled at Spring Education School for advanced English and began Mandarin Chinese at Stanford American School, improving communication alongside technical growth.",
+    skills: ["English", "Mandarin", "Presentation"]
+  },
+  {
+    date: "Feb 2025",
+    title: "Enterprise IT Support Internship",
+    highlight: "ACLEDA University of Business",
+    desc: "Joined ACLEDA University of Business as an IT Support Intern, gaining hands-on experience with network troubleshooting, hardware maintenance, and live corporate technology operations.",
+    skills: ["Network support", "Hardware systems", "User support"]
+  },
+  {
+    date: "Dec 2025 - May 2026",
+    title: "Professional Mobile & Web Training",
+    highlight: "ETEC Center",
+    desc: "Completed intensive hands-on training in cross-platform mobile development with Flutter and enterprise web application development with Laravel.",
+    skills: ["Flutter", "Laravel", "API integration"]
+  },
+  {
+    date: "Present",
+    title: "Full-Stack & Payment System Engineering",
+    highlight: "Enterprise backend and KHQR payment systems",
+    desc: "Continuing through self-learning to master Spring Boot, Node.js, and Django backends while building interactive frontends with React and Vue.js. Successfully engineered local financial solutions by integrating the dynamic Bakong KHQR payment API system.",
+    skills: ["Spring Boot", "Node.js", "Django", "Vue.js", "React", "Bakong KHQR"]
+  },
+  {
+    date: "Present",
+    title: "Database Design & Business Intelligence",
+    highlight: "Oracle, normalization, and Power BI dashboards",
+    desc: "Practicing software engineering beyond coding by designing normalized relational databases, writing SQL queries, working with Oracle, and preparing business reports in Power BI with graph and chart dashboards for clearer decision-making.",
+    skills: ["Database normalization", "Oracle SQL", "ERD design", "Power BI", "Charts", "Reports"]
+  }
+];
+
 export const GPA = [
   { id: "y1s1", semester: "Year 1 - Sem 1", score: "3.60", image: "/gpa/Y1S1.png" },
   { id: "y1s2", semester: "Year 1 - Sem 2", score: "2.80", image: "/gpa/Y1S2.png" },
@@ -38,47 +92,52 @@ export const GPA = [
   // Add more as you go...
 ];
 export const myProjects = [
-
-    {
-        id: 1,
-        name: "Native Android App",
-        tech: ["Kotlin", "Jetpack" , "Firebase", "Django"],
-        desc: "Native performance meets modern UI. Built with clean architecture principles.",
-        link: "#"
-    },
-    {
-        id: 2,
-        name: "Hybrid Mobile App",
-        tech: ["Flutter", "Dart", "Firebase","Laravel"],
-        desc: "Seamless cross-platform experience with real-time database synchronization.",
-        link: "#"
-    },
-    {
-        id: 3,
-        name: "Vuejs Authenticantion",
-        tech: ["Vue.js", "API", "Postman"],
-        desc: "Seamless cross-platform experience with real-time database synchronization.",
-        link: "#"
-    },
-    {
-        id: 4,
-        name: "Web Design",
-        tech: ["HTML", "CSS5", "Bootstrap"],
-        desc: "Selling Products.",
-        link: "#"
-    },
-    // {
-    //     id: 5,
-    //     name: "Web API",
-    //     tech: ["Vuejs", "Laravel", "Postman"],
-    //     desc: "Selling Products.",
-    //     link: "#"
-    // },
-    // {
-    //     id: 6,
-    //     name: "App API",
-    //     tech: ["Flutter", "Laravel", "Firebase"],
-    //     desc: "Selling Products.",
-    //     link: "#"
-    // }
+  {
+    id: 1,
+    name: "Android E-Commerce App",
+    tech: ["Kotlin", "Jetpack Compose", "Bakong KHQR", "Android"],
+    desc: "A native Android application for seamless online shopping, engineered with Jetpack Compose for modern UI components and integrated with the Bakong KHQR API for instant scan-to-pay functionality.",
+    link: "#",
+    repository: "https://github.com/hongsaoleang/E-Commerce.git",
+  },
+  {
+    id: 2,
+    name: "Hybrid Mobile App",
+    tech: ["Flutter", "Dart", "Firebase", "Laravel"],
+    desc: "Seamless cross-platform experience with real-time database synchronization.",
+    link: "#",
+    repository: "https://github.com/hongsaoleang/Final-ETEC-App-Customer.git",
+  },
+  {
+    id: 3,
+    name: "Vuejs Authenticantion",
+    tech: ["Vue.js", "API", "Postman"],
+    desc: "Seamless cross-platform experience with real-time database synchronization.",
+    link: "#",
+    repository: "https://github.com/hongsaoleang/Vuejs-API.git",
+  },
+  {
+    id: 4,
+    name: "Oracle Analytics Dashboard",
+    tech: ["Oracle", "SQL", "Power BI", "Data Modeling"],
+    desc: "Designed a normalized Oracle database, prepared SQL datasets, and built Power BI chart dashboards to show business performance, trends, and report insights.",
+    link: "#",
+    repository: "#",
+  },
+  {
+    id: 5,
+    name: "Web Design",
+    tech: ["HTML", "CSS3", "Bootstrap"],
+    desc: "Responsive product website focused on clean layout, reusable components, and user-friendly presentation for selling products online.",
+    link: "#",
+    repository: "#",
+  },
+  {
+    id: 6,
+    name: "Database Normalization Project",
+    tech: ["ERD", "SQL", "Oracle", "Normalization"],
+    desc: "Structured raw business data into normalized tables, reduced duplication, defined relationships, and improved query clarity for maintainable database systems.",
+    link: "#",
+    repository: "#",
+  }
 ];

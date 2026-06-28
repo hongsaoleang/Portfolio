@@ -54,13 +54,16 @@ defineProps({
 
 <style scoped>
 .glass-footer {
-  background: rgba(255, 255, 255, 0.02);
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.016)),
+    rgba(8, 12, 18, 0.74);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.34);
 }
 
 .border-glass {
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.085);
 }
 
 .footer-title {
@@ -93,10 +96,11 @@ defineProps({
   padding: 20px;
   text-decoration: none;
   color: #888;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(5, 8, 13, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.075);
   border-radius: 16px;
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
 }
 
 .contact-card .label {
@@ -125,8 +129,8 @@ defineProps({
   color: #888;
   padding: 4px 10px;
   border-radius: 6px;
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(5, 8, 13, 0.64);
+  border: 1px solid rgba(255,255,255,0.09);
 }
 
 @media (max-width: 576px) {

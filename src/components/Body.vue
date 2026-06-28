@@ -20,6 +20,56 @@
     </div>
 
     <div class="section-divider mt-5">
+      <span class="divider-text">Study Journey</span>
+    </div>
+
+    <div class="journey-card p-4 p-lg-5 rounded-4 shadow-lg border-glass">
+      <div class="row g-4 align-items-start mb-4">
+        <div class="col-lg-5">
+          <span class="journey-kicker">From first line of code to production systems</span>
+          <h3 class="journey-title mt-3 mb-3">A focused path into full-stack engineering</h3>
+          <p class="journey-intro">
+            My growth has moved from academic discipline to real IT support, specialized software training, and hands-on payment system engineering for local financial workflows.
+          </p>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="journey-summary-grid">
+            <div class="journey-summary">
+              <strong>7</strong>
+              <span>major milestones</span>
+            </div>
+            <div class="journey-summary">
+              <strong>3</strong>
+              <span>spoken languages in progress</span>
+            </div>
+            <div class="journey-summary">
+              <strong>Full-stack</strong>
+              <span>web, mobile, backend, and payments</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <article v-for="item in studyJourney" :key="item.date + item.title" class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="d-flex flex-column flex-md-row justify-content-between gap-2 mb-2">
+              <span class="timeline-date">{{ item.date }}</span>
+              <span class="timeline-highlight">{{ item.highlight }}</span>
+            </div>
+            <h4 class="timeline-title">{{ item.title }}</h4>
+            <p class="timeline-desc">{{ item.desc }}</p>
+            <div class="timeline-skills">
+              <span v-for="skill in item.skills" :key="skill" class="timeline-skill">{{ skill }}</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="section-divider mt-5">
       <span class="divider-text">Academic Records</span>
     </div>
 
@@ -73,7 +123,7 @@
 
 <script setup>
 import { ref, computed } from 'vue';
-import { frameworks, languages, ideTools, GPA } from "../assets/data/portfolio";
+import { frameworks, languages, ideTools, GPA, studyJourney } from "../assets/data/portfolio";
 
 // Configuration for Marquee animations
 const marqueeGroups = [
@@ -149,12 +199,13 @@ const activeSem = computed(() => {
   display: flex;
   align-items: center;
   gap: 12px;
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(8, 12, 18, 0.62);
   padding: 10px 25px;
   border-radius: 50px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.075);
   transition: all 0.3s ease;
   white-space: nowrap;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
 }
 
 .tech-capsule:hover {
@@ -183,11 +234,179 @@ const activeSem = computed(() => {
 
 .tech-capsule:hover .tech-name { color: #fff; }
 
+/* Study Journey */
+.journey-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.journey-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.045), transparent 34%),
+    radial-gradient(ellipse at top, rgba(13, 202, 240, 0.12), transparent 48%);
+  pointer-events: none;
+}
+
+.journey-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.journey-kicker {
+  color: #0dcaf0;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.journey-title {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.journey-intro {
+  color: #94a3b8;
+  line-height: 1.8;
+  max-width: 620px;
+}
+
+.journey-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.journey-summary {
+  min-height: 110px;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(5, 8, 13, 0.54);
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
+}
+
+.journey-summary strong {
+  display: block;
+  color: #fff;
+  font-size: 1.55rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.journey-summary span {
+  color: #8ea0b7;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 22px;
+  margin-top: 32px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 10px;
+  width: 1px;
+  background: linear-gradient(180deg, #0dcaf0, rgba(66, 184, 131, 0.45), transparent);
+}
+
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 18px;
+}
+
+.timeline-marker {
+  position: relative;
+  width: 21px;
+  height: 21px;
+  margin-top: 18px;
+  border-radius: 50%;
+  background: #050505;
+  border: 2px solid #0dcaf0;
+  box-shadow: 0 0 0 6px rgba(13, 202, 240, 0.09), 0 0 20px rgba(13, 202, 240, 0.35);
+  z-index: 1;
+}
+
+.timeline-content {
+  padding: 22px;
+  border-radius: 18px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.015)),
+    rgba(5, 8, 13, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-date {
+  color: #0dcaf0;
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.timeline-highlight {
+  color: #42b883;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.timeline-title {
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 850;
+  margin-bottom: 10px;
+}
+
+.timeline-desc {
+  color: #9ca3af;
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.timeline-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.timeline-skill {
+  color: #d8f8ff;
+  font-size: 0.72rem;
+  font-weight: 750;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(13, 202, 240, 0.08);
+  border: 1px solid rgba(13, 202, 240, 0.18);
+}
+
 /* GPA Dashboard Styles */
 .border-glass {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)),
+    rgba(8, 12, 18, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.085);
   backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.34);
 }
 
 .custom-select-wrapper {
@@ -199,9 +418,9 @@ const activeSem = computed(() => {
 .gpa-select {
   width: 100%;
   appearance: none;
-  background: #000;
+  background: rgba(3, 5, 8, 0.88);
   color: #fff;
-  border: 1px solid rgba(13, 202, 240, 0.2);
+  border: 1px solid rgba(13, 202, 240, 0.26);
   padding: 14px 20px;
   border-radius: 12px;
   cursor: pointer;
@@ -228,8 +447,8 @@ const activeSem = computed(() => {
   position: relative;
   border-radius: 20px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.095);
+  background: rgba(3, 5, 8, 0.92);
   box-shadow: 0 20px 50px rgba(0,0,0,0.5);
 }
 
@@ -261,6 +480,22 @@ const activeSem = computed(() => {
   to { transform: translateX(0); }
 }
 @media (max-width: 768px) {
+  .journey-title {
+    font-size: 1.55rem;
+  }
+
+  .journey-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-content {
+    padding: 18px;
+  }
+
+  .timeline-highlight {
+    line-height: 1.45;
+  }
+
   .transcript-img {
     height: 300px; 
     padding: 5px;
