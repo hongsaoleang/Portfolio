@@ -136,7 +136,7 @@ export const myProjects = [
     id: 6,
     name: "Database Normalization Project",
     tech: ["ERD", "SQL", "Oracle", "Normalization"],
-    desc: "Structured raw business data into normalized tables, reduced duplication, defined relationships, and improved query clarity for maintainable database systems.",
+    desc: "Structure raw business data into normalized tables, reduced duplication, defined relationships, and improved query clarity for maintainable database systems.",
     link: "#",
     repository: "#",
   }
