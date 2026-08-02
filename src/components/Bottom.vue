@@ -23,7 +23,7 @@
 
         <a href="https://www.facebook.com/hong.saoleang.1/" target="_blank" class="contact-card">
           <i class="bi bi-facebook mb-2 fs-3"></i>
-          <span class="label">ហុង សៅរ៍លាង</span>
+          <span class="label">Hong Saoleang</span>
         </a>
       </div>
 

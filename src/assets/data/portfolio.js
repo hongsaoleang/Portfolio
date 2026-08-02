@@ -88,7 +88,7 @@ export const GPA = [
   { id: "y1s1", semester: "Year 1 - Sem 1", score: "3.60", image: "/gpa/Y1S1.png" },
   { id: "y1s2", semester: "Year 1 - Sem 2", score: "2.80", image: "/gpa/Y1S2.png" },
   { id: "y2s1", semester: "Year 2 - Sem 1", score: "4.00", image: "/gpa/Y2S1.png" },
-  { id: "y2s2", semester: "Year 2 - Sem 2", score: "4.00",  image: "/gpa/Y2S1.png" },
+  { id: "y2s2", semester: "Year 2 - Sem 2", score: "4.00", image: "/gpa/Y2S2.png" },
   // Add more as you go...
 ];
 export const myProjects = [
@@ -102,7 +102,7 @@ export const myProjects = [
   },
   {
     id: 2,
-    name: "Hybrid Mobile App",
+    name: "Mobile App Cross Platform",
     tech: ["Flutter", "Dart", "Firebase", "Laravel"],
     desc: "Seamless cross-platform experience with real-time database synchronization.",
     link: "#",
